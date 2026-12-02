@@ -1,36 +1,36 @@
 {
-  "generated_at_kst": "2026-12-02T08:16:23.018931+09:00",
-  "generated_at_utc": "2026-12-01T23:16:23.018933+00:00",
+  "generated_at_kst": "2026-12-03T01:55:45.909134+09:00",
+  "generated_at_utc": "2026-12-02T16:55:45.909137+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
     "vix": {
-      "price": 19.26,
-      "prev_close": 21.96,
-      "change": -2.7,
-      "change_pct": -12.2951,
-      "date": "2026-12-01"
+      "price": 18.84,
+      "prev_close": 19.26,
+      "change": -0.42,
+      "change_pct": -2.1807,
+      "date": "2026-12-02"
     },
     "vix9d": {
-      "price": 19.41,
-      "prev_close": 22.89,
-      "change": -3.48,
-      "change_pct": -15.2031,
-      "date": "2026-12-01"
+      "price": 18.45,
+      "prev_close": 19.41,
+      "change": -0.96,
+      "change_pct": -4.9459,
+      "date": "2026-12-02"
     },
     "vix3m": {
-      "price": 20.78,
-      "prev_close": 22.63,
-      "change": -1.85,
-      "change_pct": -8.175,
-      "date": "2026-12-01"
+      "price": 20.66,
+      "prev_close": 20.78,
+      "change": -0.12,
+      "change_pct": -0.5775,
+      "date": "2026-12-02"
     },
     "vvix": {
-      "price": 89.93,
-      "prev_close": 100.91,
-      "change": -10.98,
-      "change_pct": -10.881,
-      "date": "2026-12-01"
+      "price": 89.94,
+      "prev_close": 89.93,
+      "change": 0.01,
+      "change_pct": 0.0111,
+      "date": "2026-12-02"
     },
     "skew": {
       "price": 152.58,
@@ -40,16 +40,16 @@
       "date": "2026-12-01"
     },
     "spx": {
-      "price": 7404.2002,
-      "prev_close": 7344.73,
-      "change": 59.4702,
-      "change_pct": 0.8097,
-      "date": "2026-12-01"
+      "price": 7404.8398,
+      "prev_close": 7404.2002,
+      "change": 0.6396,
+      "change_pct": 0.0086,
+      "date": "2026-12-02"
     }
   },
   "computed": {
-    "vix9d_vix_ratio": 1.0078,
-    "vix_vix3m_ratio": 0.9269
+    "vix9d_vix_ratio": 0.9793,
+    "vix_vix3m_ratio": 0.9119
   },
   "errors": [],
   "success_count": 6,
