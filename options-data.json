@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-03T06:48:02.864420+09:00",
-  "generated_at_utc": "2026-12-02T21:48:02.864423+00:00",
+  "generated_at_kst": "2026-12-03T13:24:53.475180+09:00",
+  "generated_at_utc": "2026-12-03T04:24:53.475182+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
@@ -33,11 +33,11 @@
       "date": "2026-12-02"
     },
     "skew": {
-      "price": 152.58,
-      "prev_close": 148.46,
-      "change": 4.12,
-      "change_pct": 2.7752,
-      "date": "2026-12-01"
+      "price": 152.8,
+      "prev_close": 152.58,
+      "change": 0.22,
+      "change_pct": 0.1442,
+      "date": "2026-12-02"
     },
     "spx": {
       "price": 7401.2598,
