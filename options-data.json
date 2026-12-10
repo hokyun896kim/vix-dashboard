@@ -1,55 +1,55 @@
 {
-  "generated_at_kst": "2026-12-10T03:32:20.640918+09:00",
-  "generated_at_utc": "2026-12-09T18:32:20.640919+00:00",
+  "generated_at_kst": "2026-12-10T18:51:40.994844+09:00",
+  "generated_at_utc": "2026-12-10T09:51:40.994847+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
     "vix": {
-      "price": 21.57,
-      "prev_close": 21.83,
-      "change": -0.26,
-      "change_pct": -1.191,
-      "date": "2026-12-09"
+      "price": 21.59,
+      "prev_close": 20.73,
+      "change": 0.86,
+      "change_pct": 4.1486,
+      "date": "2026-12-10"
     },
     "vix9d": {
-      "price": 23.6,
+      "price": 21.69,
       "prev_close": 23.37,
-      "change": 0.23,
-      "change_pct": 0.9842,
+      "change": -1.68,
+      "change_pct": -7.1887,
       "date": "2026-12-09"
     },
     "vix3m": {
-      "price": 22.53,
+      "price": 22.08,
       "prev_close": 22.82,
-      "change": -0.29,
-      "change_pct": -1.2708,
+      "change": -0.74,
+      "change_pct": -3.2428,
       "date": "2026-12-09"
     },
     "vvix": {
-      "price": 102.69,
+      "price": 99.33,
       "prev_close": 100.78,
-      "change": 1.91,
-      "change_pct": 1.8952,
+      "change": -1.45,
+      "change_pct": -1.4388,
       "date": "2026-12-09"
     },
     "skew": {
-      "price": 145.27,
-      "prev_close": 146.93,
-      "change": -1.66,
-      "change_pct": -1.1298,
-      "date": "2026-12-08"
+      "price": 137.02,
+      "prev_close": 145.27,
+      "change": -8.25,
+      "change_pct": -5.6791,
+      "date": "2026-12-09"
     },
     "spx": {
-      "price": 7245.6802,
+      "price": 7258.0698,
       "prev_close": 7257.0801,
-      "change": -11.3999,
-      "change_pct": -0.1571,
+      "change": 0.9897,
+      "change_pct": 0.0136,
       "date": "2026-12-09"
     }
   },
   "computed": {
-    "vix9d_vix_ratio": 1.0941,
-    "vix_vix3m_ratio": 0.9574
+    "vix9d_vix_ratio": 1.0046,
+    "vix_vix3m_ratio": 0.9778
   },
   "errors": [],
   "success_count": 6,
