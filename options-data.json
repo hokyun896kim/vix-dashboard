@@ -1,36 +1,36 @@
 {
-  "generated_at_kst": "2026-12-14T23:37:47.704889+09:00",
-  "generated_at_utc": "2026-12-14T14:37:47.704890+00:00",
+  "generated_at_kst": "2026-12-15T06:46:09.527345+09:00",
+  "generated_at_utc": "2026-12-14T21:46:09.527349+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
     "vix": {
-      "price": 23.32,
+      "price": 24.61,
       "prev_close": 23.25,
-      "change": 0.07,
-      "change_pct": 0.3011,
+      "change": 1.36,
+      "change_pct": 5.8495,
       "date": "2026-12-14"
     },
     "vix9d": {
-      "price": 23.29,
-      "prev_close": 28.34,
-      "change": -5.05,
-      "change_pct": -17.8193,
-      "date": "2026-12-11"
+      "price": 25.27,
+      "prev_close": 23.29,
+      "change": 1.98,
+      "change_pct": 8.5015,
+      "date": "2026-12-14"
     },
     "vix3m": {
-      "price": 24.22,
-      "prev_close": 25.83,
-      "change": -1.61,
-      "change_pct": -6.2331,
-      "date": "2026-12-11"
+      "price": 25.06,
+      "prev_close": 24.22,
+      "change": 0.84,
+      "change_pct": 3.4682,
+      "date": "2026-12-14"
     },
     "vvix": {
-      "price": 106.25,
-      "prev_close": 115.52,
-      "change": -9.27,
-      "change_pct": -8.0246,
-      "date": "2026-12-11"
+      "price": 105.09,
+      "prev_close": 106.25,
+      "change": -1.16,
+      "change_pct": -1.0918,
+      "date": "2026-12-14"
     },
     "skew": {
       "price": 140.92,
@@ -40,16 +40,16 @@
       "date": "2026-12-11"
     },
     "spx": {
-      "price": 7105.7202,
+      "price": 6984.5801,
       "prev_close": 7066.1699,
-      "change": 39.5503,
-      "change_pct": 0.5597,
+      "change": -81.5898,
+      "change_pct": -1.1547,
       "date": "2026-12-14"
     }
   },
   "computed": {
-    "vix9d_vix_ratio": 0.9987,
-    "vix_vix3m_ratio": 0.9628
+    "vix9d_vix_ratio": 1.0268,
+    "vix_vix3m_ratio": 0.982
   },
   "errors": [],
   "success_count": 6,
