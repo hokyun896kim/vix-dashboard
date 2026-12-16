@@ -1,14 +1,14 @@
 {
-  "generated_at_kst": "2026-12-16T18:33:53.848863+09:00",
-  "generated_at_utc": "2026-12-16T09:33:53.848866+00:00",
+  "generated_at_kst": "2026-12-16T20:50:20.711052+09:00",
+  "generated_at_utc": "2026-12-16T11:50:20.711054+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
     "vix": {
-      "price": 24.3,
+      "price": 24.59,
       "prev_close": 24.61,
-      "change": -0.31,
-      "change_pct": -1.2597,
+      "change": -0.02,
+      "change_pct": -0.0813,
       "date": "2026-12-16"
     },
     "vix9d": {
@@ -48,8 +48,8 @@
     }
   },
   "computed": {
-    "vix9d_vix_ratio": 1.0399,
-    "vix_vix3m_ratio": 0.9697
+    "vix9d_vix_ratio": 1.0277,
+    "vix_vix3m_ratio": 0.9812
   },
   "errors": [],
   "success_count": 6,
