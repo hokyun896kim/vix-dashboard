@@ -1,6 +1,6 @@
 {
-  "generated_at_kst": "2026-12-18T09:53:19.753094+09:00",
-  "generated_at_utc": "2026-12-18T00:53:19.753096+00:00",
+  "generated_at_kst": "2026-12-18T14:41:54.977103+09:00",
+  "generated_at_utc": "2026-12-18T05:41:54.977105+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
@@ -26,11 +26,11 @@
       "date": "2026-12-17"
     },
     "vvix": {
-      "price": 92.99,
-      "prev_close": 99.89,
-      "change": -6.9,
-      "change_pct": -6.9076,
-      "date": "2026-12-17"
+      "price": 99.89,
+      "prev_close": 105.82,
+      "change": -5.93,
+      "change_pct": -5.6039,
+      "date": "2026-12-16"
     },
     "skew": {
       "price": 141.01,
