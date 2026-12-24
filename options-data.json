@@ -1,55 +1,55 @@
 {
-  "generated_at_kst": "2026-12-23T20:54:16.657465+09:00",
-  "generated_at_utc": "2026-12-23T11:54:16.657467+00:00",
+  "generated_at_kst": "2026-12-24T10:39:52.882748+09:00",
+  "generated_at_utc": "2026-12-24T01:39:52.882750+00:00",
   "source": "yfinance via GitHub Actions",
   "version": "3.0",
   "metrics": {
     "vix": {
-      "price": 17.27,
-      "prev_close": 17.0,
-      "change": 0.27,
-      "change_pct": 1.5882,
+      "price": 15.68,
+      "prev_close": 17.35,
+      "change": -1.67,
+      "change_pct": -9.6254,
       "date": "2026-12-23"
     },
     "vix9d": {
-      "price": 14.83,
-      "prev_close": 14.29,
-      "change": 0.54,
-      "change_pct": 3.7789,
-      "date": "2026-12-21"
+      "price": 12.75,
+      "prev_close": 15.0,
+      "change": -2.25,
+      "change_pct": -15.0,
+      "date": "2026-12-23"
     },
     "vix3m": {
-      "price": 19.89,
-      "prev_close": 20.29,
-      "change": -0.4,
-      "change_pct": -1.9714,
-      "date": "2026-12-21"
+      "price": 19.16,
+      "prev_close": 20.13,
+      "change": -0.97,
+      "change_pct": -4.8187,
+      "date": "2026-12-23"
     },
     "vvix": {
-      "price": 87.38,
-      "prev_close": 87.58,
-      "change": -0.2,
-      "change_pct": -0.2284,
-      "date": "2026-12-21"
+      "price": 81.53,
+      "prev_close": 87.35,
+      "change": -5.82,
+      "change_pct": -6.6629,
+      "date": "2026-12-23"
     },
     "skew": {
-      "price": 150.7,
-      "prev_close": 147.39,
-      "change": 3.31,
-      "change_pct": 2.2457,
-      "date": "2026-12-21"
+      "price": 154.8,
+      "prev_close": 152.34,
+      "change": 2.46,
+      "change_pct": 1.6148,
+      "date": "2026-12-23"
     },
     "spx": {
-      "price": 7349.1602,
-      "prev_close": 7301.3301,
-      "change": 47.8301,
-      "change_pct": 0.6551,
-      "date": "2026-12-22"
+      "price": 7378.4399,
+      "prev_close": 7318.0698,
+      "change": 60.3701,
+      "change_pct": 0.8249,
+      "date": "2026-12-23"
     }
   },
   "computed": {
-    "vix9d_vix_ratio": 0.8587,
-    "vix_vix3m_ratio": 0.8683
+    "vix9d_vix_ratio": 0.8131,
+    "vix_vix3m_ratio": 0.8184
   },
   "errors": [],
   "success_count": 6,
